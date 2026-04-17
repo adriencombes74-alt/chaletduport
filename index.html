@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Chalet du Port — Restaurant au bord du Lac d'Annecy, Menthon-Saint-Bernard</title>
+    <meta name="description" content="Le Chalet du Port, restaurant au bord du Lac d'Annecy à Menthon-Saint-Bernard. Cuisine française, terrasse avec vue panoramique, saveurs savoyardes. Réservez votre table.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#hero" class="nav__logo">Le Chalet du Port</a>
+            <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav__links" id="navLinks">
+                <li><a href="#decouvrir">Découvrir</a></li>
+                <li><a href="#horaires">Horaires</a></li>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#carte">La Carte</a></li>
+                <li><a href="#reservation" class="nav__cta">Réserver</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero__bg">
+            <img src="images/hero.jpg" alt="Le port de Menthon-Saint-Bernard au bord du Lac d'Annecy" class="hero__img" id="heroImg">
+            <div class="hero__overlay"></div>
+        </div>
+        <div class="hero__content">
+            <p class="hero__eyebrow">Menthon-Saint-Bernard · Lac d'Annecy</p>
+            <h1 class="hero__title">Le Chalet<br><em>du Port</em></h1>
+            <p class="hero__subtitle">Cuisine française les pieds dans l'eau, face aux montagnes</p>
+            <a href="#reservation" class="hero__btn">Réserver une table</a>
+        </div>
+        <div class="hero__scroll">
+            <span>Défiler</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- Discover Section -->
+    <section class="discover" id="decouvrir">
+        <div class="discover__grid">
+            <div class="discover__image" data-reveal>
+                <img src="images/terrasse.jpg" alt="Terrasse du Chalet du Port avec vue sur le Lac d'Annecy au coucher de soleil">
+            </div>
+            <div class="discover__text" data-reveal>
+                <span class="section-label">Notre histoire</span>
+                <h2 class="discover__title">Un refuge <em>au bord de l'eau</em></h2>
+                <p class="discover__body">
+                    Niché sur les rives du lac d'Annecy, Le Chalet du Port est un lieu où le temps s'arrête. 
+                    Ici, la cuisine française se savoure face à un panorama exceptionnel — les eaux turquoise 
+                    du lac et les sommets alpins en toile de fond.
+                </p>
+                <p class="discover__body">
+                    Notre terrasse, véritable écrin de verdure, accueille les petits-déjeuners ensoleillés, 
+                    les déjeuners généreux et les dîners au crépuscule. Une cuisine sincère, des produits du terroir 
+                    savoyard, et l'hospitalité alpine à chaque instant.
+                </p>
+                <div class="discover__tags">
+                    <span>Terrasse lac</span>
+                    <span>Cuisine française</span>
+                    <span>Saveurs savoyardes</span>
+                    <span>Animaux bienvenus</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accent Band -->
+    <section class="band">
+        <div class="band__inner">
+            <span class="band__item">Petit-déjeuner</span>
+            <span class="band__dot">·</span>
+            <span class="band__item">Déjeuner</span>
+            <span class="band__dot">·</span>
+            <span class="band__item">Brunch</span>
+            <span class="band__dot">·</span>
+            <span class="band__item">Dîner</span>
+            <span class="band__dot">·</span>
+            <span class="band__item">Terrasse</span>
+            <span class="band__dot">·</span>
+            <span class="band__item">Vue lac</span>
+        </div>
+    </section>
+
+    <!-- Hours & Info Section -->
+    <section class="hours" id="horaires">
+        <div class="hours__container">
+            <div class="hours__header" data-reveal>
+                <span class="section-label">Nous retrouver</span>
+                <h2 class="hours__title">Horaires <em>d'ouverture</em></h2>
+            </div>
+            <div class="hours__grid" data-reveal>
+                <div class="hours__card">
+                    <table class="hours__table">
+                        <tbody>
+                            <tr>
+                                <td class="hours__day">Lundi</td>
+                                <td class="hours__time">08:30 — 22:00</td>
+                            </tr>
+                            <tr class="hours__closed">
+                                <td class="hours__day">Mardi</td>
+                                <td class="hours__time">Fermé</td>
+                            </tr>
+                            <tr>
+                                <td class="hours__day">Mercredi</td>
+                                <td class="hours__time">08:30 — 22:00</td>
+                            </tr>
+                            <tr>
+                                <td class="hours__day">Jeudi</td>
+                                <td class="hours__time">08:30 — 22:00</td>
+                            </tr>
+                            <tr>
+                                <td class="hours__day">Vendredi</td>
+                                <td class="hours__time">08:30 — 22:00</td>
+                            </tr>
+                            <tr>
+                                <td class="hours__day">Samedi</td>
+                                <td class="hours__time">08:30 — 22:00</td>
+                            </tr>
+                            <tr>
+                                <td class="hours__day">Dimanche</td>
+                                <td class="hours__time">08:30 — 22:00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="hours__formule">
+                        <span class="hours__formule-label">Formule du midi</span>
+                        <p>Du lundi au vendredi, hors jours fériés</p>
+                        <div class="hours__formule-prices">
+                            <span>Plat du jour <strong>19 €</strong></span>
+                            <span>Plat + Dessert <strong>24 €</strong></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hours__info">
+                    <div class="hours__info-item">
+                        <h3>Adresse</h3>
+                        <p>Chef Lieu<br>74290 Menthon-Saint-Bernard</p>
+                    </div>
+                    <div class="hours__info-item">
+                        <h3>Téléphone</h3>
+                        <p><a href="tel:+33450600583">04 50 60 05 83</a></p>
+                    </div>
+                    <div class="hours__info-item">
+                        <h3>Services</h3>
+                        <p>Terrasse · Accessible PMR<br>Animaux acceptés · CB acceptée<br>Chaises hautes disponibles</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="galerie">
+        <div class="gallery__header" data-reveal>
+            <span class="section-label">Ambiance</span>
+            <h2 class="gallery__title">Notre <em>univers</em></h2>
+        </div>
+        <div class="gallery__grid" data-reveal>
+            <div class="gallery__item gallery__item--tall">
+                <img src="images/exterior.jpg" alt="Le Chalet du Port, restaurant lakeside à Menthon-Saint-Bernard" loading="lazy">
+            </div>
+            <div class="gallery__item">
+                <img src="images/hero.jpg" alt="Le port de Menthon-Saint-Bernard" loading="lazy">
+            </div>
+            <div class="gallery__item">
+                <img src="images/terrasse.jpg" alt="Terrasse du restaurant avec vue sur le lac au coucher de soleil" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="carte">
+        <div class="menu__container">
+            <div class="menu__header" data-reveal>
+                <span class="section-label">Découvrir</span>
+                <h2 class="menu__title">La <em>Carte</em></h2>
+            </div>
+
+            <!-- Menu Tabs -->
+            <div class="menu__tabs" data-reveal>
+                <button class="menu__tab menu__tab--active" data-tab="salades" id="tab-salades">Salades</button>
+                <button class="menu__tab" data-tab="viandes" id="tab-viandes">Viandes</button>
+                <button class="menu__tab" data-tab="poissons" id="tab-poissons">Poissons & Veg</button>
+                <button class="menu__tab" data-tab="savoyards" id="tab-savoyards">Savoyards</button>
+                <button class="menu__tab" data-tab="desserts" id="tab-desserts">Desserts</button>
+                <button class="menu__tab" data-tab="boissons" id="tab-boissons">Boissons</button>
+            </div>
+
+            <!-- Salades -->
+            <div class="menu__panel menu__panel--active" id="panel-salades">
+                <div class="menu__items">
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Salade de Chevrotin Miel & Thym</h3>
+                            <p>Salade, Tomates, Jambon Savoie 16 mois, Miel, Thym, Granny Smith</p>
+                        </div>
+                        <span class="menu__price">19 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Salade de Lentilles & Saumon Fumé</h3>
+                            <p>Lentilles vertes, Avocat, Saumon fumé par nos soins, Roquette, Tomates, Vinaigrette citron & aneth</p>
+                        </div>
+                        <span class="menu__price">20 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Salade César</h3>
+                            <p>Salade Iceberg, Croûtons, Grana Padano, Poulet pané, Œuf dur, Tomates, Sauce César</p>
+                        </div>
+                        <span class="menu__price">19 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Planche de Charcuterie</h3>
+                            <p>Jambon de Savoie 16 mois, Spionata Piccante, Salami italien</p>
+                        </div>
+                        <div class="menu__price-group">
+                            <span class="menu__price-label">Petite</span>
+                            <span class="menu__price">18 €</span>
+                            <span class="menu__price-label">Grande</span>
+                            <span class="menu__price">24 €</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Viandes -->
+            <div class="menu__panel" id="panel-viandes">
+                <div class="menu__items">
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Burger du Chalet</h3>
+                            <p>Pain artisanal, Steak haché, Salade, Tomate, Oignons confits, Sauce cheddar, Frites</p>
+                        </div>
+                        <span class="menu__price">23 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Burger Veggie</h3>
+                            <p>Pain artisanal, Steak avocat-maïs, Tomate, Aubergine, Frites</p>
+                        </div>
+                        <span class="menu__price">23 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Faux Filet Black Angus Argentine 200g</h3>
+                            <p>Sauce Chimichurri, Frites & Salade</p>
+                        </div>
+                        <span class="menu__price">26 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Côte de Cochon Française 300g</h3>
+                            <p>Cuisson basse température, Pleurotes, Frites & Salade</p>
+                        </div>
+                        <span class="menu__price">28 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Escalope Savoyarde</h3>
+                            <p>Filet de poulet, Jambon cru, Crème, Reblochon, Frites & Salade</p>
+                        </div>
+                        <span class="menu__price">23 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Tartare de Bœuf Façon Thaï</h3>
+                            <p>Viande d'Aubrac, Sauce soja, Gingembre, Coriandre, Menthe, Cacahuètes, Salade de légumes à l'asiatique</p>
+                        </div>
+                        <span class="menu__price">23 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Tartare de Bœuf Traditionnel</h3>
+                            <p>Viande d'Aubrac, Câpres, Cornichons, Échalotes, Jaune d'œuf, Frites & Salade</p>
+                        </div>
+                        <span class="menu__price">23 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Poissons & Végétarien -->
+            <div class="menu__panel" id="panel-poissons">
+                <div class="menu__items">
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Fish and Chips</h3>
+                            <p>Cabillaud pané, Sauce Tartare, Frites et Salade</p>
+                        </div>
+                        <span class="menu__price">22 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Curry de Poisson Lait de Coco</h3>
+                            <p>Pâte de curry, Lait de coco, Coriandre, Riz</p>
+                        </div>
+                        <span class="menu__price">25 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Tartare de Thon</h3>
+                            <p>Sauce Soja, Coriandre, Salade de légumes & Frites</p>
+                        </div>
+                        <span class="menu__price">26 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Riz Sauté aux Légumes</h3>
+                            <p>Wakamé, Sauce soja, Gingembre, Coriandre</p>
+                        </div>
+                        <span class="menu__price">20 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Savoyards -->
+            <div class="menu__panel" id="panel-savoyards">
+                <div class="menu__items">
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Croziflette</h3>
+                            <p>Pâtes de sarrasin, Lardons, Oignons, Crème, Reblochon</p>
+                        </div>
+                        <span class="menu__price">22 €</span>
+                    </div>
+                    <div class="menu__item menu__item--featured">
+                        <div class="menu__item-info">
+                            <h3>Fondue Savoyarde 3 Fromages <em>(2 pers. min.)</em></h3>
+                            <p>Salade verte · Minimum 2 personnes</p>
+                        </div>
+                        <span class="menu__price">24 €<small>/pers</small></span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Escalope Savoyarde</h3>
+                            <p>Filet de poulet, Jambon cru, Crème, Reblochon, Frites & Salade</p>
+                        </div>
+                        <span class="menu__price">23 €</span>
+                    </div>
+                    <div class="menu__item menu__item--special">
+                        <div class="menu__item-info">
+                            <h3>Menu Enfant</h3>
+                            <p>Nuggets & Frites ou Mini Croziflette · Gâteau au chocolat ou boule de glace</p>
+                        </div>
+                        <span class="menu__price">12 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu__panel" id="panel-desserts">
+                <div class="menu__dessert-note">Tous nos desserts à <strong>9 €</strong></div>
+                <div class="menu__items">
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Brioche Perdue</h3>
+                            <p>Caramel beurre salé, Glace vanille</p>
+                        </div>
+                        <span class="menu__price">9 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Crème Brûlée à la Vanille</h3>
+                            <p>Crème à la vanille</p>
+                        </div>
+                        <span class="menu__price">9 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Gâteau au Chocolat</h3>
+                            <p>Crème anglaise</p>
+                        </div>
+                        <span class="menu__price">9 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Tiramisu du Moment</h3>
+                            <p>Voir le serveur</p>
+                        </div>
+                        <span class="menu__price">9 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Crumble du Moment</h3>
+                            <p>Glace vanille</p>
+                        </div>
+                        <span class="menu__price">9 €</span>
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu__item-info">
+                            <h3>Desserts & Glaces du Moment</h3>
+                            <p>Voir aussi la carte des glaces</p>
+                        </div>
+                        <span class="menu__price">9 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boissons -->
+            <div class="menu__panel" id="panel-boissons">
+                <div class="menu__drinks-grid">
+                    <div class="menu__drinks-col">
+                        <h3 class="menu__drinks-title">Apéritifs</h3>
+                        <div class="menu__items menu__items--compact">
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Kir (cassis, mûre, framboise ou pêche)</h4></div>
+                                <span class="menu__price">4 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Kir Royal</h4></div>
+                                <span class="menu__price">10 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Coupe de champagne</h4></div>
+                                <span class="menu__price">9,70 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Apérol Spritz</h4></div>
+                                <span class="menu__price">9 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Porto</h4></div>
+                                <span class="menu__price">3,50 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Campari / Suze</h4></div>
+                                <span class="menu__price">4 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Martini rouge / blanc</h4></div>
+                                <span class="menu__price">4 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Pastis / Ricard</h4></div>
+                                <span class="menu__price">3 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Jus de fruits</h4></div>
+                                <span class="menu__price">4 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Sodas</h4></div>
+                                <span class="menu__price">3,90 €</span>
+                            </div>
+                        </div>
+
+                        <h3 class="menu__drinks-title">Bières</h3>
+                        <div class="menu__items menu__items--compact">
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Warsteiner pression 25cl</h4></div>
+                                <span class="menu__price">4 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Warsteiner pression 50cl</h4></div>
+                                <span class="menu__price">7,30 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Monaco / Picon bière</h4></div>
+                                <span class="menu__price">4 — 4,30 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Bière blanche 25cl</h4></div>
+                                <span class="menu__price">4,90 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Bière blanche 50cl</h4></div>
+                                <span class="menu__price">8,20 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Bière sans alcool</h4></div>
+                                <span class="menu__price">4,50 €</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu__drinks-col">
+                        <h3 class="menu__drinks-title">Vins blancs de Savoie</h3>
+                        <div class="menu__items menu__items--compact">
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Apremont « Vieilles Vignes » — Mme Thevenon</h4></div>
+                                <div class="menu__price-group-inline">
+                                    <span>37,5cl <strong>16 €</strong></span>
+                                    <span>75cl <strong>24 €</strong></span>
+                                </div>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Roussette Altesse — M Masson</h4></div>
+                                <div class="menu__price-group-inline">
+                                    <span>18 €</span>
+                                    <span>22 €</span>
+                                    <span>28 €</span>
+                                </div>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Chignin Bergeron « Les Damoiselles » — MM Quénard</h4></div>
+                                <span class="menu__price">38 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Chablis « Brocard » — Bourgogne</h4></div>
+                                <span class="menu__price">43 €</span>
+                            </div>
+                        </div>
+
+                        <h3 class="menu__drinks-title">Vins rouges</h3>
+                        <div class="menu__items menu__items--compact">
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Gamay « vieilles vignes » — M Masson (Savoie)</h4></div>
+                                <div class="menu__price-group-inline">
+                                    <span>37,5cl <strong>17 €</strong></span>
+                                    <span>75cl <strong>24 €</strong></span>
+                                </div>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Mondeuse arbin — M Trosset (Savoie)</h4></div>
+                                <div class="menu__price-group-inline">
+                                    <span>27 €</span>
+                                    <span>36 €</span>
+                                </div>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Crozes-Hermitage — Cave de Tain</h4></div>
+                                <div class="menu__price-group-inline">
+                                    <span>27 €</span>
+                                    <span>36 €</span>
+                                </div>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Médoc — Mademoiselle L. Bio</h4></div>
+                                <span class="menu__price">34 €</span>
+                            </div>
+                        </div>
+
+                        <h3 class="menu__drinks-title">Vins rosés & Bulles</h3>
+                        <div class="menu__items menu__items--compact">
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Gamay rosé AOP « Vieilles vignes » — M Masson</h4></div>
+                                <div class="menu__price-group-inline">
+                                    <span>17 €</span>
+                                    <span>24 €</span>
+                                </div>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Champagne Haton Classique</h4></div>
+                                <span class="menu__price">65 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Champagne Haton Rosé</h4></div>
+                                <span class="menu__price">65 €</span>
+                            </div>
+                            <div class="menu__item">
+                                <div class="menu__item-info"><h4>Pétillant — Crémant de Savoie</h4></div>
+                                <span class="menu__price">32 €</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="reservation__container">
+            <div class="reservation__left" data-reveal>
+                <span class="section-label section-label--light">Votre table vous attend</span>
+                <h2 class="reservation__title">Réserver</h2>
+                <p class="reservation__desc">
+                    Choisissez votre créneau idéal pour profiter d'un moment exceptionnel 
+                    au bord du lac. Pour les groupes de plus de 8 personnes, 
+                    merci de nous contacter directement par téléphone.
+                </p>
+                <div class="reservation__phone">
+                    <span>Ou appelez-nous</span>
+                    <a href="tel:+33450600583">04 50 60 05 83</a>
+                </div>
+                <div class="reservation__note">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="rgba(255,255,255,0.2)" stroke-width="1.2"/><path d="M8 7V11M8 5.5V5" stroke="rgba(255,255,255,0.4)" stroke-width="1.2" stroke-linecap="round"/></svg>
+                    <span>Le restaurant est fermé le mardi</span>
+                </div>
+            </div>
+            <div class="reservation__right" data-reveal>
+                <form class="reservation__form" id="reservationForm" novalidate>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="nom">Nom</label>
+                            <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+                        </div>
+                        <div class="form__group">
+                            <label for="prenom">Prénom</label>
+                            <input type="text" id="prenom" name="prenom" required placeholder="Votre prénom">
+                        </div>
+                    </div>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                        </div>
+                        <div class="form__group">
+                            <label for="telephone">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" required placeholder="06 00 00 00 00">
+                        </div>
+                    </div>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form__group">
+                            <label for="heure">Heure</label>
+                            <select id="heure" name="heure" required>
+                                <option value="" disabled selected>Choisir</option>
+                                <optgroup label="Matin">
+                                    <option value="08:30">08:30</option>
+                                    <option value="09:00">09:00</option>
+                                    <option value="09:30">09:30</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="10:30">10:30</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="11:30">11:30</option>
+                                </optgroup>
+                                <optgroup label="Déjeuner">
+                                    <option value="12:00">12:00</option>
+                                    <option value="12:30">12:30</option>
+                                    <option value="13:00">13:00</option>
+                                    <option value="13:30">13:30</option>
+                                    <option value="14:00">14:00</option>
+                                </optgroup>
+                                <optgroup label="Dîner">
+                                    <option value="19:00">19:00</option>
+                                    <option value="19:30">19:30</option>
+                                    <option value="20:00">20:00</option>
+                                    <option value="20:30">20:30</option>
+                                    <option value="21:00">21:00</option>
+                                    <option value="21:30">21:30</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="couverts">Couverts</label>
+                            <select id="couverts" name="couverts" required>
+                                <option value="" disabled selected>Personnes</option>
+                                <option value="1">1 personne</option>
+                                <option value="2">2 personnes</option>
+                                <option value="3">3 personnes</option>
+                                <option value="4">4 personnes</option>
+                                <option value="5">5 personnes</option>
+                                <option value="6">6 personnes</option>
+                                <option value="7">7 personnes</option>
+                                <option value="8">8 personnes</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label for="service">Service</label>
+                            <select id="service" name="service">
+                                <option value="" disabled selected>Type de repas</option>
+                                <option value="petit-dejeuner">Petit-déjeuner</option>
+                                <option value="dejeuner">Déjeuner</option>
+                                <option value="brunch">Brunch</option>
+                                <option value="diner">Dîner</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form__group form__group--full">
+                        <label for="message">Message <span>(optionnel)</span></label>
+                        <textarea id="message" name="message" rows="3" placeholder="Allergies, occasion spéciale, terrasse souhaitée..."></textarea>
+                    </div>
+                    <button type="submit" class="form__submit" id="submitBtn">
+                        <span>Confirmer la réservation</span>
+                    </button>
+                    <div class="form__success" id="formSuccess">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="#4a7c59"/><path d="M10 16.5L14 20.5L22 12.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        <p>Merci ! Votre demande de réservation a bien été envoyée.<br>Nous vous confirmerons par email sous 24h.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map" id="acces">
+        <div class="map__header" data-reveal>
+            <span class="section-label">Venir nous voir</span>
+            <h2 class="map__title">Nous <em>trouver</em></h2>
+        </div>
+        <div class="map__embed">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2778.5!2d6.1841226!3d45.8590068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478b919af1339bad%3A0xfccd0e8c49c8f86!2sLe%20Chalet%20du%20Port!5e0!3m2!1sfr!2sfr!4v1713000000000!5m2!1sfr!2sfr"
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Localisation du Chalet du Port">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <span class="footer__logo">Le Chalet du Port</span>
+                <p class="footer__address">Chef Lieu, 74290 Menthon-Saint-Bernard<br>
+                    <a href="tel:+33450600583">04 50 60 05 83</a>
+                </p>
+            </div>
+            <div class="footer__links">
+                <a href="#decouvrir">Découvrir</a>
+                <a href="#horaires">Horaires</a>
+                <a href="#galerie">Galerie</a>
+                <a href="#carte">La Carte</a>
+                <a href="#reservation">Réserver</a>
+                <a href="#acces">Accès</a>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Le Chalet du Port — Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
